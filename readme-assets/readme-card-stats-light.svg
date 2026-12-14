@@ -4,7 +4,7 @@
 <text x="48" y="92" fill="#57606a" font-family="JetBrains Mono,monospace" font-size="16">@Omai5 · live GitHub data</text>
 <line x1="48" y1="118" x2="852" y2="118" stroke="#d0d7de"/>
 <g font-family="JetBrains Mono,monospace">
-<text x="72" y="170" fill="#57606a" font-size="16">PUBLIC REPOS</text><text x="72" y="208" fill="#aa9bef" font-size="32" font-weight="700">5</text>
+<text x="72" y="170" fill="#57606a" font-size="16">PUBLIC REPOS</text><text x="72" y="208" fill="#aa9bef" font-size="32" font-weight="700">6</text>
 <text x="300" y="170" fill="#57606a" font-size="16">STARS</text><text x="300" y="208" fill="#aa9bef" font-size="32" font-weight="700">1</text>
 <text x="500" y="170" fill="#57606a" font-size="16">FORKS</text><text x="500" y="208" fill="#aa9bef" font-size="32" font-weight="700">0</text>
 <text x="690" y="170" fill="#57606a" font-size="16">FOLLOWERS</text><text x="690" y="208" fill="#aa9bef" font-size="32" font-weight="700">3</text>
